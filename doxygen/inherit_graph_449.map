@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classesi_1_1QueuedDecodeTypeDeserializer.html" title="Helper base class for stateful deserializers which may emit zero, one, or many typed outputs for each..." alt="" coords="5,44,299,72"/>
+<area shape="rect" id="Node000001" href="$classesi_1_1SerialListTypeDeserializer.html" title=" " alt="" coords="366,5,582,50"/>
+<area shape="poly" id="edge259_Node000000_Node000001" title=" " alt="" coords="314,40,368,38,363,38,314,46"/>
+<area shape="rect" id="Node000002" href="$classesi_1_1SerialListTypeDeserializer.html" title="Reusable serial&#45;list window deserializer." alt="" coords="347,74,601,102"/>
+<area shape="poly" id="edge260_Node000000_Node000002" title=" " alt="" coords="314,70,349,76,344,76,314,76"/>
+</map>

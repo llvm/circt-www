@@ -1,0 +1,13 @@
+<map id="circt::ArcPreprocessingOptions" name="circt::ArcPreprocessingOptions">
+<area shape="rect" id="Node000001" title=" " alt="" coords="841,82,1061,110"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="422,5,635,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="650,25,733,31,818,44,873,60,922,81,916,81,871,65,817,49,733,36,651,30"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="413,114,643,210"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="659,171,738,170,817,158,848,148,878,135,926,111,931,109,880,140,850,153,818,163,738,175,659,177"/>
+<area shape="rect" id="Node000004" href="$structOMEvaluatorValue.html" title="A value type for use in C APIs that just wraps a pointer to an Object." alt="" coords="149,120,290,148"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="305,139,415,152,410,152,305,145"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,120,66,148"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="81,132,150,133,146,136,82,137"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="140,176,299,204"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="315,182,389,177,410,177,415,177,389,182,315,188"/>
+</map>

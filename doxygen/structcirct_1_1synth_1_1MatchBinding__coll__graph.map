@@ -1,0 +1,7 @@
+<map id="circt::synth::MatchBinding" name="circt::synth::MatchBinding">
+<area shape="rect" id="Node000001" title="Describes how a matched pattern&#39;s pins bind to a cut." alt="" coords="106,128,296,156"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,210,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="102,46,102,77,105,90,111,103,124,116,142,128,136,128,121,120,107,106,100,92,97,77,99,50"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="255,5,336,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="293,46,285,78,268,106,253,120,236,130,234,125,250,115,264,103,280,76,289,50"/>
+</map>

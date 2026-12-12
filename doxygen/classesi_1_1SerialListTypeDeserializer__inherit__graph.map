@@ -1,0 +1,7 @@
+<map id="esi::SerialListTypeDeserializer&lt; T &gt;" name="esi::SerialListTypeDeserializer&lt; T &gt;">
+<area shape="rect" id="Node000001" title="Reusable serial&#45;list window deserializer." alt="" coords="25,82,279,110"/>
+<area shape="rect" id="Node000003" href="$classesi_1_1SerialListTypeDeserializer.html" title=" " alt="" coords="44,183,260,228"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="154,124,154,183,150,181,150,128"/>
+<area shape="rect" id="Node000002" href="$classesi_1_1QueuedDecodeTypeDeserializer.html" title="Helper base class for stateful deserializers which may emit zero, one, or many typed outputs for each..." alt="" coords="5,5,299,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,46,155,83,149,81,151,51"/>
+</map>

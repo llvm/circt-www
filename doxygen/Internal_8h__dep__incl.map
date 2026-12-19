@@ -1,0 +1,24 @@
+<map id="/home/runner/work/circt&#45;www/circt&#45;www/circt_src/include/circt/Dialect/Arc/Runtime/Internal.h" name="/home/runner/work/circt&#45;www/circt&#45;www/circt_src/include/circt/Dialect/Arc/Runtime/Internal.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="407,5,594,84"/>
+<area shape="rect" id="Node000002" href="$TraceEncoder_8h.html" title=" " alt="" coords="407,132,594,211"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="502,97,503,133,498,130,499,102"/>
+<area shape="rect" id="Node000006" href="$ArcRuntime_8cpp.html" title=" " alt="" coords="5,385,193,464"/>
+<area shape="poly" id="edge11_Node000001_Node000006" title=" " alt="" coords="390,66,306,91,214,130,169,155,127,185,91,220,60,260,50,290,52,323,62,355,76,384,71,385,57,357,46,323,44,289,55,257,87,216,124,181,166,150,211,125,304,86,394,63"/>
+<area shape="rect" id="Node000007" href="$ModelInstance_8cpp.html" title=" " alt="" coords="469,385,657,464"/>
+<area shape="poly" id="edge12_Node000001_Node000007" title=" " alt="" coords="609,61,698,86,792,124,837,150,880,180,918,216,949,257,960,279,965,299,961,319,949,339,925,363,901,377,876,384,850,385,794,382,762,383,727,388,658,404,657,399,727,383,762,378,794,377,850,380,875,378,899,372,922,359,945,336,956,317,960,299,955,281,945,260,914,220,876,184,835,154,789,129,696,91,610,67"/>
+<area shape="rect" id="Node000003" href="$FSTTraceEncoder_8h.html" title=" " alt="" coords="730,259,934,337"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="609,210,732,258,727,259,608,216"/>
+<area shape="rect" id="Node000005" href="$ModelInstance_8h.html" title=" " alt="" coords="70,259,261,337"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="390,214,263,263,261,259,394,211"/>
+<area shape="rect" id="Node000008" href="$VCDTraceEncoder_8h.html" title=" " alt="" coords="285,259,494,337"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="458,221,426,260,422,256,454,224"/>
+<area shape="rect" id="Node000010" href="$TraceEncoder_8cpp.html" title=" " alt="" coords="519,259,706,337"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="546,220,580,259,575,258,544,225"/>
+<area shape="rect" id="Node000004" href="$FSTTraceEncoder_8cpp.html" title=" " alt="" coords="739,385,926,464"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="834,351,834,387,830,383,831,355"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="140,349,122,386,118,383,136,353"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="276,335,369,359,457,383,472,389,466,389,456,388,367,364,276,341"/>
+<area shape="poly" id="edge8_Node000008_Node000007" title=" " alt="" coords="456,344,512,385,506,384,455,349"/>
+<area shape="rect" id="Node000009" href="$VCDTraceEncoder_8cpp.html" title=" " alt="" coords="257,385,445,464"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="375,351,365,387,361,383,371,354"/>
+</map>

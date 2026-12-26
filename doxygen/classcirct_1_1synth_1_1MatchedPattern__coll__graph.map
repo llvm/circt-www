@@ -1,0 +1,26 @@
+<map id="circt::synth::MatchedPattern" name="circt::synth::MatchedPattern">
+<area shape="rect" id="Node000001" title="Represents a cut that has been successfully matched to a rewriting pattern." alt="" coords="1166,108,1370,136"/>
+<area shape="rect" id="Node000002" href="$structcirct_1_1synth_1_1CutRewritePattern.html" title="Base class for cut rewriting patterns used in combinational logic optimization." alt="" coords="835,8,1008,53"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1023,42,1143,69,1193,87,1239,108,1233,108,1191,92,1142,74,1024,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="476,16,592,44"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="607,28,837,29,832,31,608,33"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="815,76,1028,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="1044,99,1168,113,1163,113,1044,104"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="501,162,566,190"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="582,170,1028,138,1168,130,1163,131,1029,143,582,175"/>
+<area shape="rect" id="Node000006" href="$structcirct_1_1synth_1_1MatchResult.html" title="Full payload for implementing a cut with a pattern." alt="" coords="830,268,1013,296"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="582,181,680,200,792,229,891,268,885,268,790,234,678,206,582,186"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="980,260,1057,231,1141,194,1197,163,1243,138,1248,136,1200,168,1144,199,1059,236,981,265"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="446,236,622,264"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="638,256,833,274,827,275,638,262"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="450,288,618,333"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="633,311,710,311,791,306,864,296,859,297,791,311,710,316,633,317"/>
+<area shape="rect" id="Node000009" href="$structcirct_1_1synth_1_1MatchBinding.html" title="Describes how a matched pattern&#39;s pins bind to a cut." alt="" coords="439,356,629,384"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="645,365,717,357,790,342,848,320,894,297,900,296,850,324,792,347,718,363,645,370"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="5,318,210,346"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="225,340,440,360,436,363,225,345"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="67,396,148,424"/>
+<area shape="poly" id="edge11_Node000009_Node000011" title=" " alt="" coords="163,416,269,422,330,418,390,407,401,401,414,393,447,385,452,384,416,398,404,405,392,412,331,423,269,427,163,421"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="415,408,653,453"/>
+<area shape="poly" id="edge12_Node000006_Node000012" title=" " alt="" coords="668,424,730,413,790,393,827,371,860,345,907,298,911,296,863,349,830,376,792,398,731,418,668,429"/>
+</map>

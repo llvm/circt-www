@@ -1,0 +1,18 @@
+<map id="esi::QueuedDecodeTypeDeserializer&lt; T &gt;" name="esi::QueuedDecodeTypeDeserializer&lt; T &gt;">
+<area shape="rect" id="Node000001" title="Helper base class for stateful deserializers which may emit zero, one, or many typed outputs for each..." alt="" coords="5,138,299,166"/>
+<area shape="rect" id="Node000002" href="$classesi_1_1SerialListTypeDeserializer.html" title=" " alt="" coords="968,5,1184,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,127,248,92,322,61,407,38,495,22,584,11,672,5,835,5,970,15,965,16,835,10,672,11,585,16,496,27,408,43,324,66,250,97,189,131"/>
+<area shape="rect" id="Node000003" href="$classesi_1_1SerialListTypeDeserializer.html" title="Reusable serial&#45;list window deserializer." alt="" coords="541,43,796,71"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="204,130,260,111,322,94,434,75,543,65,538,67,434,80,323,100,262,116,206,134"/>
+<area shape="rect" id="Node000004" href="$classesi_1_1QueuedDecodeTypeDeserializer.html" title=" " alt="" coords="541,95,796,139"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="314,138,542,124,538,127,315,143"/>
+<area shape="rect" id="Node000006" href="$classesi_1_1QueuedDecodeTypeDeserializer.html" title=" " alt="" coords="541,164,796,209"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="294,165,323,167,542,181,538,183,322,173,295,170"/>
+<area shape="rect" id="Node000007" href="$classesi_1_1QueuedDecodeTypeDeserializer.html" title=" " alt="" coords="541,233,796,278"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="201,169,260,190,323,209,434,230,543,245,538,246,433,235,322,214,258,195,201,174"/>
+<area shape="rect" id="Node000008" href="$classesi_1_1QueuedDecodeTypeDeserializer.html" title=" " alt="" coords="541,303,796,347"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="180,174,243,224,282,250,324,270,377,288,433,302,543,320,537,320,432,307,376,294,322,275,280,254,240,229,179,179"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="810,55,944,47,970,47,965,48,944,53,811,60"/>
+<area shape="rect" id="Node000005" href="$classSerialCoordOutputBatch_1_1TypeDeserializer.html" title=" " alt="" coords="988,95,1165,139"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="811,114,990,117,984,117,812,120"/>
+</map>

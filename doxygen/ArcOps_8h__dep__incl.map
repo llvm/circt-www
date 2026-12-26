@@ -1,0 +1,95 @@
+<map id="/home/runner/work/circt&#45;www/circt&#45;www/circt_src/include/circt/Dialect/Arc/ArcOps.h" name="/home/runner/work/circt&#45;www/circt&#45;www/circt_src/include/circt/Dialect/Arc/ArcOps.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="4362,5,4550,84"/>
+<area shape="rect" id="Node000002" href="$ArcCostModel_8h.html" title=" " alt="" coords="246,132,434,211"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="4344,47,3645,57,2574,74,1464,99,998,116,647,135,537,145,435,158,434,153,536,140,647,129,998,110,1464,94,2574,68,3645,52,4349,47"/>
+<area shape="rect" id="Node000005" href="$ModelInfo_8h.html" title=" " alt="" coords="910,132,1098,211"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="4345,47,3660,57,2651,72,2139,84,1682,98,1326,115,1200,124,1117,135,1099,138,1098,133,1116,129,1200,119,1326,109,1682,92,2138,78,2651,67,3660,51,4350,47"/>
+<area shape="rect" id="Node000006" href="$LowerArcToLLVM_8cpp.html" title=" " alt="" coords="483,259,674,337"/>
+<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="4344,47,3574,57,2432,74,1863,86,1369,99,1006,116,891,125,830,135,770,159,714,192,664,227,622,260,620,256,660,223,711,187,768,154,829,129,891,120,1006,110,1369,94,1863,80,2432,69,3574,52,4349,47"/>
+<area shape="rect" id="Node000008" href="$ModelInfo_8cpp.html" title=" " alt="" coords="698,267,910,329"/>
+<area shape="poly" id="edge16_Node000001_Node000008" title=" " alt="" coords="4344,46,3584,48,2462,57,1903,67,1420,83,1224,93,1067,105,957,119,921,126,900,134,868,162,843,197,826,234,813,269,810,264,821,232,839,194,864,158,897,130,920,121,956,114,1066,100,1223,88,1420,78,1903,62,2461,52,3584,43,4350,46"/>
+<area shape="rect" id="Node000009" href="$InferContext_8cpp.html" title=" " alt="" coords="1145,259,1338,337"/>
+<area shape="poly" id="edge24_Node000001_Node000009" title=" " alt="" coords="4344,47,3624,56,2578,72,2064,83,1626,98,1317,115,1227,124,1190,134,1181,147,1176,161,1179,193,1193,226,1212,259,1207,257,1188,229,1174,195,1171,161,1176,145,1187,130,1226,119,1317,109,1626,92,2064,78,2578,67,3624,51,4349,47"/>
+<area shape="rect" id="Node000010" href="$InsertRuntime_8cpp.html" title=" " alt="" coords="1361,259,1554,337"/>
+<area shape="poly" id="edge28_Node000001_Node000010" title=" " alt="" coords="4344,47,3629,57,2590,72,2080,84,1646,98,1339,115,1250,124,1212,134,1200,152,1197,170,1201,189,1213,209,1227,225,1241,235,1272,244,1308,247,1350,256,1364,263,1358,262,1349,261,1307,252,1271,249,1239,240,1223,229,1209,212,1196,191,1191,170,1195,150,1209,130,1249,119,1338,109,1646,92,2080,78,2590,67,3629,51,4350,47"/>
+<area shape="rect" id="Node000011" href="$ConvertToArcs_8cpp.html" title=" " alt="" coords="1223,132,1438,211"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="4344,47,3722,59,2818,76,1954,102,1638,117,1526,126,1451,135,1440,137,1439,132,1450,129,1525,120,1637,112,1954,96,2818,71,3722,54,4349,47"/>
+<area shape="rect" id="Node000012" href="$ArcDialect_8cpp.html" title=" " alt="" coords="1462,140,1677,202"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="4345,45,3818,48,3047,57,2643,67,2262,83,1935,105,1800,119,1689,135,1654,143,1653,137,1688,129,1799,113,1935,100,2262,77,2643,62,3047,51,3818,43,4350,45"/>
+<area shape="rect" id="Node000013" href="$ArcFolds_8cpp.html" title=" " alt="" coords="1700,140,1903,202"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="4344,46,3856,49,3151,59,2783,69,2437,85,2139,106,2017,119,1915,135,1882,143,1881,137,1914,129,2016,114,2139,101,2437,79,2783,64,3151,53,3856,44,4350,45"/>
+<area shape="rect" id="Node000014" href="$ArcOps_8cpp.html" title=" " alt="" coords="1926,140,2120,202"/>
+<area shape="poly" id="edge14_Node000001_Node000014" title=" " alt="" coords="4345,46,3894,50,3253,61,2918,72,2605,87,2336,108,2224,120,2133,135,2101,143,2100,137,2132,129,2224,115,2335,102,2605,82,2918,66,3252,56,3894,45,4350,46"/>
+<area shape="rect" id="Node000015" href="$ArcReductions_8cpp.html" title=" " alt="" coords="2144,140,2384,202"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="4344,47,3940,56,3376,71,3084,82,2810,96,2574,113,2397,135,2359,142,2358,137,2396,129,2574,108,2810,91,3083,76,3376,65,3940,51,4350,47"/>
+<area shape="rect" id="Node000016" href="$AddTaps_8cpp.html" title=" " alt="" coords="2408,132,2600,211"/>
+<area shape="poly" id="edge17_Node000001_Node000016" title=" " alt="" coords="4344,47,3978,55,3477,69,3218,80,2977,94,2769,112,2613,135,2601,137,2601,132,2612,129,2769,107,2976,89,3218,75,3476,64,3978,50,4350,47"/>
+<area shape="rect" id="Node000017" href="$AllocateState_8cpp.html" title=" " alt="" coords="2624,132,2816,211"/>
+<area shape="poly" id="edge18_Node000001_Node000017" title=" " alt="" coords="4344,48,4018,58,3579,73,3144,98,2965,115,2829,135,2817,137,2817,132,2828,129,2964,109,3144,93,3578,68,4017,52,4350,48"/>
+<area shape="rect" id="Node000018" href="$ArcCanonicalizer_8cpp.html" title=" " alt="" coords="2840,132,3032,211"/>
+<area shape="poly" id="edge19_Node000001_Node000018" title=" " alt="" coords="4344,49,4058,61,3682,77,3313,102,3160,117,3045,135,3033,137,3033,132,3044,129,3159,112,3312,96,3681,72,4057,55,4350,49"/>
+<area shape="rect" id="Node000019" href="$Arc_2Transforms_2Dedup_8cpp.html" title=" " alt="" coords="3056,132,3248,211"/>
+<area shape="poly" id="edge20_Node000001_Node000019" title=" " alt="" coords="4344,50,4099,64,3786,81,3481,105,3356,119,3261,135,3249,137,3249,132,3260,129,3355,114,3481,100,3785,76,4099,59,4350,50"/>
+<area shape="rect" id="Node000020" href="$ExtractModelFunctions_8cpp.html" title=" " alt="" coords="3272,132,3472,211"/>
+<area shape="poly" id="edge21_Node000001_Node000020" title=" " alt="" coords="4344,47,4179,56,3964,69,3724,95,3603,112,3485,135,3473,137,3472,132,3484,129,3602,107,3723,89,3963,64,4179,50,4350,47"/>
+<area shape="rect" id="Node000021" href="$FindInitialVectors_8cpp.html" title=" " alt="" coords="3496,132,3688,211"/>
+<area shape="poly" id="edge22_Node000001_Node000021" title=" " alt="" coords="4349,51,4215,62,4053,78,3876,101,3701,135,3689,138,3688,132,3700,129,3875,96,4052,72,4215,57,4344,51"/>
+<area shape="rect" id="Node000022" href="$GenerateDriver_8cpp.html" title=" " alt="" coords="3712,132,3904,211"/>
+<area shape="poly" id="edge23_Node000001_Node000022" title=" " alt="" coords="4350,57,4146,88,4031,109,3917,135,3905,138,3904,133,3916,129,4029,104,4145,83,4344,58"/>
+<area shape="rect" id="Node000023" href="$InferMemories_8cpp.html" title=" " alt="" coords="3928,132,4120,211"/>
+<area shape="poly" id="edge25_Node000001_Node000023" title=" " alt="" coords="4350,72,4133,135,4121,138,4120,133,4131,129,4345,73"/>
+<area shape="rect" id="Node000024" href="$InferStateProperties_8cpp.html" title=" " alt="" coords="4144,132,4336,211"/>
+<area shape="poly" id="edge26_Node000001_Node000024" title=" " alt="" coords="4379,91,4308,134,4307,129,4373,93"/>
+<area shape="rect" id="Node000025" href="$InlineArcs_8cpp.html" title=" " alt="" coords="4360,132,4552,211"/>
+<area shape="poly" id="edge27_Node000001_Node000025" title=" " alt="" coords="4458,98,4458,133,4454,130,4454,102"/>
+<area shape="rect" id="Node000026" href="$LatencyRetiming_8cpp.html" title=" " alt="" coords="4576,132,4768,211"/>
+<area shape="poly" id="edge29_Node000001_Node000026" title=" " alt="" coords="4537,89,4608,132,4602,131,4536,95"/>
+<area shape="rect" id="Node000027" href="$LowerArcsToFuncs_8cpp.html" title=" " alt="" coords="4792,132,4984,211"/>
+<area shape="poly" id="edge30_Node000001_Node000027" title=" " alt="" coords="4565,70,4781,129,4794,136,4789,135,4779,135,4565,75"/>
+<area shape="rect" id="Node000028" href="$LowerArrays_8cpp.html" title=" " alt="" coords="5008,132,5200,211"/>
+<area shape="poly" id="edge31_Node000001_Node000028" title=" " alt="" coords="4566,55,4767,83,4883,104,4997,129,5011,135,5005,135,4996,135,4882,109,4766,88,4565,60"/>
+<area shape="rect" id="Node000029" href="$LowerContextOps_8cpp.html" title=" " alt="" coords="5224,132,5416,211"/>
+<area shape="poly" id="edge32_Node000001_Node000029" title=" " alt="" coords="4566,48,4698,57,4860,72,5037,96,5213,129,5227,135,5221,135,5212,135,5036,101,4859,78,4697,62,4566,53"/>
+<area shape="rect" id="Node000030" href="$LowerCoroutines_8cpp.html" title=" " alt="" coords="5440,132,5632,211"/>
+<area shape="poly" id="edge33_Node000001_Node000030" title=" " alt="" coords="4565,44,4733,49,4949,63,5189,88,5311,107,5429,129,5442,135,5437,134,5428,135,5310,112,5189,94,4949,68,4733,55,4565,49"/>
+<area shape="rect" id="Node000031" href="$LowerLUT_8cpp.html" title=" " alt="" coords="5656,132,5848,211"/>
+<area shape="poly" id="edge34_Node000001_Node000031" title=" " alt="" coords="4565,48,4812,59,5123,76,5425,100,5550,114,5645,129,5658,135,5653,134,5644,135,5549,119,5425,105,5123,82,4812,64,4565,53"/>
+<area shape="rect" id="Node000032" href="$Arc_2Transforms_2LowerProcesses_8cpp.html" title=" " alt="" coords="5872,132,6064,211"/>
+<area shape="poly" id="edge35_Node000001_Node000032" title=" " alt="" coords="4565,46,4853,55,5227,72,5594,96,5746,112,5861,129,5874,135,5869,134,5860,135,5745,117,5593,102,5227,77,4853,61,4565,51"/>
+<area shape="rect" id="Node000033" href="$LowerState_8cpp.html" title=" " alt="" coords="6088,132,6280,211"/>
+<area shape="poly" id="edge36_Node000001_Node000033" title=" " alt="" coords="4565,45,4894,53,5330,68,5762,93,5941,109,6077,129,6090,135,6085,134,6076,135,5940,115,5762,98,5330,73,4893,58,4565,50"/>
+<area shape="rect" id="Node000034" href="$LowerVectorizations_8cpp.html" title=" " alt="" coords="6304,132,6496,211"/>
+<area shape="poly" id="edge37_Node000001_Node000034" title=" " alt="" coords="4565,44,4933,50,5432,64,5690,75,5930,89,6137,107,6293,129,6306,135,6301,134,6292,135,6136,112,5930,94,5689,80,5432,69,4933,55,4566,50"/>
+<area shape="rect" id="Node000035" href="$LowerVerifSimulations_8cpp.html" title=" " alt="" coords="6521,132,6719,211"/>
+<area shape="poly" id="edge38_Node000001_Node000035" title=" " alt="" coords="4565,44,4971,48,5533,61,5824,72,6097,87,6332,106,6509,129,6523,135,6518,134,6508,135,6331,111,6097,92,5824,77,5533,66,4971,54,4565,49"/>
+<area shape="rect" id="Node000036" href="$MakeTables_8cpp.html" title=" " alt="" coords="6744,132,6936,211"/>
+<area shape="poly" id="edge39_Node000001_Node000036" title=" " alt="" coords="4565,43,5010,46,5637,56,5964,67,6270,82,6533,103,6642,115,6731,129,6746,135,6741,134,6730,135,6641,121,6532,108,6269,88,5964,72,5637,62,5010,51,4565,49"/>
+<area shape="rect" id="Node000037" href="$MergeIfs_8cpp.html" title=" " alt="" coords="6960,132,7152,211"/>
+<area shape="poly" id="edge40_Node000001_Node000037" title=" " alt="" coords="4565,43,5048,43,5738,52,6099,63,6438,78,6729,100,6849,114,6949,129,6962,135,6957,134,6948,135,6849,119,6729,106,6438,84,6099,68,5738,58,5048,48,4565,48"/>
+<area shape="rect" id="Node000038" href="$MergeTaps_8cpp.html" title=" " alt="" coords="7176,132,7368,211"/>
+<area shape="poly" id="edge41_Node000001_Node000038" title=" " alt="" coords="4566,45,5136,54,5946,72,6716,97,6998,112,7098,121,7165,129,7178,135,7173,134,7164,135,7097,126,6998,117,6716,102,5946,77,5136,59,4566,50"/>
+<area shape="rect" id="Node000039" href="$MuxToControlFlow_8cpp.html" title=" " alt="" coords="7392,132,7584,211"/>
+<area shape="poly" id="edge42_Node000001_Node000039" title=" " alt="" coords="4566,45,5176,53,6055,70,6498,81,6892,95,7199,111,7308,120,7381,129,7394,135,7389,134,7380,135,7308,125,7199,116,6892,100,6498,86,6055,75,5176,58,4566,50"/>
+<area shape="rect" id="Node000040" href="$OutlineArcs_8cpp.html" title=" " alt="" coords="7608,132,7800,211"/>
+<area shape="poly" id="edge43_Node000001_Node000040" title=" " alt="" coords="4566,44,5216,52,6163,68,6642,79,7068,93,7401,110,7518,119,7597,129,7610,135,7605,134,7596,135,7518,125,7400,115,7068,98,6641,84,6163,73,5216,57,4566,50"/>
+<area shape="rect" id="Node000041" href="$SimplifyVariadicOps_8cpp.html" title=" " alt="" coords="7824,132,8016,211"/>
+<area shape="poly" id="edge44_Node000001_Node000041" title=" " alt="" coords="4565,44,5255,51,6270,66,6785,77,7244,91,7602,109,7728,119,7813,129,7826,135,7821,134,7812,135,7728,124,7601,114,7244,97,6785,83,6270,71,5255,56,4565,49"/>
+<area shape="rect" id="Node000042" href="$SplitFuncs_8cpp.html" title=" " alt="" coords="8040,132,8232,211"/>
+<area shape="poly" id="edge45_Node000001_Node000042" title=" " alt="" coords="4565,44,5295,50,6377,64,6928,75,7420,90,7803,108,7939,118,8029,129,8042,135,8037,134,8028,135,7938,123,7803,113,7420,95,6928,81,6377,69,5295,55,4565,49"/>
+<area shape="rect" id="Node000043" href="$SplitLoops_8cpp.html" title=" " alt="" coords="8256,132,8448,211"/>
+<area shape="poly" id="edge46_Node000001_Node000043" title=" " alt="" coords="4565,44,5334,49,6484,62,7071,73,7595,88,8004,106,8149,117,8245,129,8258,135,8253,134,8244,135,8148,123,8004,112,7595,93,7071,79,6484,68,5334,54,4565,49"/>
+<area shape="rect" id="Node000044" href="$StripSV_8cpp.html" title=" " alt="" coords="8472,132,8664,211"/>
+<area shape="poly" id="edge47_Node000001_Node000044" title=" " alt="" coords="4565,44,5372,48,6591,60,7214,71,7771,86,8205,105,8359,117,8461,129,8474,135,8469,134,8460,135,8358,122,8205,111,7771,91,7214,77,6591,66,5372,53,4565,49"/>
+<area shape="rect" id="Node000045" href="$pipelines_8cpp.html" title=" " alt="" coords="8688,140,8915,202"/>
+<area shape="poly" id="edge48_Node000001_Node000045" title=" " alt="" coords="4565,44,5411,49,6698,63,7357,74,7946,88,8406,107,8568,118,8677,129,8716,140,8710,140,8676,135,8568,123,8405,112,7946,94,7356,79,6698,68,5411,54,4565,49"/>
+<area shape="rect" id="Node000003" href="$ArcCostModel_8cpp.html" title=" " alt="" coords="222,267,459,329"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="342,224,342,268,338,265,338,228"/>
+<area shape="rect" id="Node000004" href="$PrintCostModel_8cpp.html" title=" " alt="" coords="5,259,198,337"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="255,217,177,261,174,256,250,219"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="898,199,686,261,675,265,674,260,685,256,893,200"/>
+<area shape="rect" id="Node000007" href="$ModelInfoExport_8cpp.html" title=" " alt="" coords="934,259,1122,337"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="1016,224,1023,260,1019,257,1013,228"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="932,218,853,269,851,264,927,220"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="1092,216,1170,259,1165,258,1091,221"/>
+<area shape="poly" id="edge9_Node000005_Node000010" title=" " alt="" coords="1113,196,1350,256,1364,263,1358,262,1349,261,1113,201"/>
+</map>
